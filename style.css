@@ -43,6 +43,10 @@ body {
   gap: 0.75rem;
 }
 
+#weekWeather .icon {
+    font-size: clamp(2rem, 8vw, 4rem);
+}
+
 article {
     background-color: var(--card);
     padding: 1rem;

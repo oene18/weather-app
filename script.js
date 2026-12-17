@@ -46,6 +46,7 @@ function makeDayCard({ date, code, min, max }) {
   const iconElement = document.createElement("div");
   const tempElement = document.createElement("div");
   const descriptionElement = document.createElement("div");
+  iconElement.classList.add("icon");
   dayElement.textContent = dayName;
   iconElement.textContent = describe(code).icon;
   tempElement.textContent = Math.round(min) + "°C / " + Math.round(max) + "°C";
