@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>#1 Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <hgroup>
+      <h1>Number One Weather App World Wide</h1>
+      <h2>Find the weather for your location</h2>
+    </hgroup>
+    <form id="searchForm" action="" method="get" name="weatherForm">
+      <fieldset>
+        <label for="weatherLocation">Location </label>
+        <input
+          id="weatherLocation"
+          name="weatherLocation"
+          type="text"
+          required
+        />
+
+        <button>Search</button>
+      </fieldset>
+    </form>
+    <main>
+      <div id="currentWeather"></div>
+      <div id="weekWeather"></div>
+    </main>
+  </body>
+</html>

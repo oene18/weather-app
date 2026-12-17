@@ -1,0 +1,55 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+    color-scheme: light dark;
+    --bg: #eef4f8;
+    --card: #ffffff;
+    --text: #1c2b36;
+
+}
+
+body {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 1rem;
+    font-family: system-ui, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #14202a;
+        --card: #1f2f3c;
+        --text: #e8f1f7;
+    }
+}
+#currentWeather {
+    margin: 1rem 0;
+}
+#currentWeather .temperature {
+    font-size: clamp(3rem, 12vw, 6rem);
+}
+
+#weekWeather {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  gap: 0.75rem;
+}
+
+article {
+    background-color: var(--card);
+    padding: 1rem;
+    border-radius: .5rem;
+    text-align: center;
+}
+
+#currentWeather .icon {
+        font-size: clamp(3rem, 12vw, 6rem);
+    }
