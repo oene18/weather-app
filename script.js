@@ -13,7 +13,7 @@ form.addEventListener("submit", (event) => {
 async function searchLocation(location) {
   const name = `${encodeURIComponent(location)}`;
   const url = new URL(
-    `https://geocoding-api.open-meteo.com/v1/search?name=${name}&count=1&language=en`,
+    `https://geocoding-api.open-meteo.com/v1/search?name=${name}&count=1&language=nl`,
   );
   const geoLocation = await getJson(url);
   if (!geoLocation.results) {
@@ -63,7 +63,7 @@ function makeCurrentLocation(location, current) {
   const descriptionDiv = document.createElement("div");
   const iconDiv = document.createElement("div");
   const placeH3 = document.createElement("h3");
-  placeH3.textContent = location.name;
+  placeH3.textContent = `${location.name}, ${location.country}`;
   tempDiv.textContent = Math.round(current.temperature_2m) + " °C";
   tempDiv.classList.add("temperature");
   iconDiv.classList.add("icon");
