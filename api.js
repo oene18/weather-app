@@ -1,4 +1,4 @@
-async function getJson(url {
+async function getJson(url) {
   const response = await fetch(url);
   checkStatus(response);
   return response.json();
