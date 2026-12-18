@@ -1,4 +1,4 @@
-import { describe } from "./weather-codes.js";
+import { describe } from "./weather-codes";
 export function makeCurrentLocation(location, current) {
   const card = document.createElement("article");
   const tempDiv = document.createElement("div");

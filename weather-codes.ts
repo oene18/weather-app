@@ -1,4 +1,6 @@
-const wmo = {
+export type WeatherInfo = { text: string; icon: string};
+
+const wmo: Record<number, WeatherInfo> = {
   0: { text: "Clear sky", icon: "\u2600\uFE0F" },
   1: { text: "Mainly clear", icon: "\u26C5\uFE0F" },
   2: { text: "Partly cloudy", icon: "\u{1F325}\uFE0F" },
@@ -30,6 +32,6 @@ const wmo = {
   99: { text: "Thunderstorm with heavy hail", icon: "\u{1F329}" },
 };
 
-export function describe(code) {
+export function describe(code: number): WeatherInfo {
   return wmo[code] ?? { text: "Unknown", icon: "❓" };
 }

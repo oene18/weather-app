@@ -1,5 +1,5 @@
-import { searchLocation, getWeather } from "./api.js";
-import { makeCurrentLocation, makeDayCard, makeDays } from "./cards.js";
+import { searchLocation, getWeather } from "./api";
+import { makeCurrentLocation, makeDayCard, makeDays } from "./cards";
 const form = document.querySelector("#searchForm");
 const wLocation = document.querySelector("#weatherLocation");
 const currentWeather = document.querySelector("#currentWeather");
