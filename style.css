@@ -1,4 +1,3 @@
-
 *,
 *::before,
 *::after {
@@ -6,35 +5,33 @@
 }
 
 :root {
-    color-scheme: light dark;
-    --bg: #eef4f8;
-    --card: #ffffff;
-    --text: #1c2b36;
-
+  color-scheme: light dark;
+  --bg: #eef4f8;
+  --card: #ffffff;
+  --text: #1c2b36;
 }
 
 body {
-    max-width: 60rem;
-    margin: 0 auto;
-    padding: 1rem;
-    font-family: system-ui, sans-serif;
-    background-color: var(--bg);
-    color: var(--text);
-
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
 }
 
 @media (prefers-color-scheme: dark) {
-    :root {
-        --bg: #14202a;
-        --card: #1f2f3c;
-        --text: #e8f1f7;
-    }
+  :root {
+    --bg: #14202a;
+    --card: #1f2f3c;
+    --text: #e8f1f7;
+  }
 }
 #currentWeather {
-    margin: 1rem 0;
+  margin: 1rem 0;
 }
 #currentWeather .temperature {
-    font-size: clamp(3rem, 12vw, 6rem);
+  font-size: clamp(3rem, 12vw, 6rem);
 }
 
 #weekWeather {
@@ -44,16 +41,16 @@ body {
 }
 
 #weekWeather .icon {
-    font-size: clamp(2rem, 8vw, 4rem);
+  font-size: clamp(2rem, 8vw, 4rem);
 }
 
 article {
-    background-color: var(--card);
-    padding: 1rem;
-    border-radius: .5rem;
-    text-align: center;
+  background-color: var(--card);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  text-align: center;
 }
 
 #currentWeather .icon {
-        font-size: clamp(3rem, 12vw, 6rem);
-    }
+  font-size: clamp(3rem, 12vw, 6rem);
+}

@@ -18,7 +18,9 @@ export function makeCurrentLocation(
   const descriptionDiv = document.createElement("div");
   const iconDiv = document.createElement("div");
   const placeH3 = document.createElement("h3");
-  placeH3.textContent = `${location.name}, ${location.country}`;
+  placeH3.textContent = location.country
+    ? `${location.name}, ${location.country}`
+    : location.name;
   tempDiv.textContent = Math.round(current.temperature_2m) + " °C";
   tempDiv.classList.add("temperature");
   iconDiv.classList.add("icon");
