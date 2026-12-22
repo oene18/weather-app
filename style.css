@@ -25,8 +25,7 @@ body {
 
 @media (prefers-color-scheme: dark) {
     :root {
-        /* --bg: #14202a; */
-        --bg: #8f2b6a;
+        --bg: #14202a;
         --card: #1f2f3c;
         --text: #e8f1f7;
     }
