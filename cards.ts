@@ -1,5 +1,17 @@
 import { describe } from "./weather-codes";
-export function makeCurrentLocation(location, current) {
+import type { GeoLocation, WeatherResponse } from "./api";
+
+type DayForecast = {
+  date: string;
+  code: number;
+  min: number;
+  max: number;
+};
+
+export function makeCurrentLocation(
+  location: GeoLocation,
+  current: WeatherResponse["current"],
+) {
   const card = document.createElement("article");
   const tempDiv = document.createElement("div");
   const windDiv = document.createElement("div");
@@ -17,7 +29,7 @@ export function makeCurrentLocation(location, current) {
   return card;
 }
 
-export function makeDayCard({ date, code, min, max }) {
+export function makeDayCard({ date, code, min, max }: DayForecast) {
   const card = document.createElement("article");
   const dayName = new Date(date).toLocaleDateString("en-GB", {
     weekday: "short",
@@ -36,7 +48,7 @@ export function makeDayCard({ date, code, min, max }) {
   return card;
 }
 
-export function makeDays(daily) {
+export function makeDays(daily: WeatherResponse["daily"]): DayForecast[] {
   return daily.time.map((date, i) => ({
     date,
     code: daily.weather_code[i],
